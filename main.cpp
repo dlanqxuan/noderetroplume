@@ -17,12 +17,6 @@ void sum_range() {
     (void)acc;
 }
 
-void small_factorial() {
-    int result = 1;
-    for (int i = 1; i <= 6; ++i) result *= i;
-    (void)result;
-}
-
 void balanced_sum() {
     int left = 1 + 2 + 3;
     int right = 4 + 2;
@@ -31,15 +25,18 @@ void balanced_sum() {
 }
 
 extern "C" int vivid_maple();
-extern "C" void swift_compass();
-extern "C" void sable_hollow();
+extern "C" void misty_spruce();
+extern "C" void clever_boulder();
+extern "C" void swift_thorn();
+extern "C" void cobalt_orbit();
 
 int main() {
     count_vowels();
     sum_range();
-    small_factorial();
     balanced_sum();
-    swift_compass();
-    sable_hollow();
+    misty_spruce();
+    clever_boulder();
+    swift_thorn();
+    cobalt_orbit();
     return vivid_maple();
 }
